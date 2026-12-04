@@ -1,0 +1,4 @@
+# dsh-video-studio bundle patch：同一个包同时提供 host 半片与浏览器半片
+- insert:
+    - id: video-studio
+      name: dsh-video-studio

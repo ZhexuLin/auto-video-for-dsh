@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Video studio (dsh-video-studio)",
+    "description": "Turn a pile of clips into a finished film: analyze the footage, pick the best moments, cut and join them, and add music it finds or generates. Open it with the \"视频工作室\" (video studio) button at the sidebar foot: create a project, add videos, analyze the footage, adjust duration, aspect, resolution, and frame rate, then press 生成成片 (render) and preview or download the result in the panel. With no music uploaded it first tries a built-in royalty-free catalog (Kevin MacLeod, CC BY 4.0) and otherwise synthesizes a bed locally; catalog tracks require attribution, which the panel and tool output both report. Rendering uses the ffmpeg found on this machine (auto-detected, or set explicitly in settings). Projects and footage live under $DSH_HOME/dsh-video-studio/projects and stay on disk after the plugin is turned off."
+  }
+}
